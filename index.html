@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIDENT | Премиальная Стоматология</title>
+    <meta name="description" content="Эстетическая стоматология премиум-класса. Создаем безупречные улыбки в атмосфере абсолютного комфорта.">
+    
+    <!-- Google Fonts: Playfair Display for headings, Inter for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">ALIDENT.</a>
+            <nav class="nav">
+                <a href="#services" class="nav-link">Услуги</a>
+                <a href="#about" class="nav-link">О клинике</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+            </nav>
+            <a href="#appointment" class="btn btn-outline">Записаться</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content animate-on-scroll">
+                <h1 class="hero-title">Современная стоматология<br><em>премиум уровня</em></h1>
+                <p class="hero-text">Безболезненное лечение, точная диагностика и идеальная улыбка</p>
+                
+                <div class="trust-elements">
+                    <div class="trust-item">
+                        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span>1000+ довольных клиентов</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span>Современное оборудование</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        <span>Опытные специалисты</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#appointment" class="btn btn-primary">Записаться</a>
+                    <a href="https://wa.me/70000000000" target="_blank" class="btn btn-outline btn-whatsapp">
+                        <svg viewBox="0 0 24 24" fill="currentColor" class="whatsapp-icon"><path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.112.551 4.17 1.597 5.986L.141 23.364l5.485-1.439A11.968 11.968 0 0012.031 24c6.645 0 12.031-5.385 12.031-12.031S18.676 0 12.031 0zm3.832 17.266c-.161.455-.939.873-1.32.915-.353.039-.817.067-2.387-.584-1.896-.786-3.111-2.73-3.203-2.853-.092-.123-.765-1.02-.765-1.947 0-.928.483-1.385.653-1.57.17-.184.37-.23.493-.23.123 0 .245.001.353.006.115.005.27-.044.423.324.161.388.553 1.355.603 1.454.049.099.081.215.02.338-.061.123-.092.199-.184.307-.092.108-.195.235-.276.323-.09.096-.184.202-.08.382.104.18 .462.766.992 1.24.685.612 1.258.8 1.438.892.18.092.285.077.392-.046.108-.123.465-.541.59-.727.123-.184.246-.153.415-.092.17.061 1.076.507 1.26.599.184.092.307.138.353.215.046.077.046.446-.115.901z"/></svg>
+                        Написать в WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper animate-on-scroll fade-in-right">
+                <img src="hero.png" alt="Интерьер клиники" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+    <section class="advantages bg-light">
+        <div class="container">
+            <div class="advantages-grid">
+                <div class="advantage-card animate-on-scroll">
+                    <div class="advantage-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                    </div>
+                    <h3 class="advantage-title">Современное оборудование</h3>
+                    <p class="advantage-text">Используем передовые микроскопы и 3D-технологии для ювелирной точности.</p>
+                </div>
+                <div class="advantage-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="advantage-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3 class="advantage-title">Стерильность</h3>
+                    <p class="advantage-text">Многоступенчатая система инфекционного контроля по международным стандартам.</p>
+                </div>
+                <div class="advantage-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="advantage-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                    <h3 class="advantage-title">Индивидуальный подход</h3>
+                    <p class="advantage-text">Персональный план лечения с учетом всех ваших физиологических особенностей.</p>
+                </div>
+                <div class="advantage-card animate-on-scroll" style="transition-delay: 0.3s;">
+                    <div class="advantage-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    </div>
+                    <h3 class="advantage-title">Гарантия качества</h3>
+                    <p class="advantage-text">Уверенность в результате благодаря использованию сертифицированных премиум-материалов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">Направления <em>работы</em></h2>
+            
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="M12 8v8M8 12h8"></path></svg>
+                    </div>
+                    <h3 class="service-name">Лечение зубов</h3>
+                    <p class="service-desc">Безболезненное лечение кариеса и его осложнений под микроскопом с максимальным сохранением здоровых тканей.</p>
+                    <a href="#appointment" class="service-link">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
+                </div>
+                
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L8 6h8l-4-4zM8 6v4c0 2.21 1.79 4 4 4s4-1.79 4-4V6"></path><path d="M12 14v8M9 18h6"></path></svg>
+                    </div>
+                    <h3 class="service-name">Имплантация</h3>
+                    <p class="service-desc">Бережное восстановление утраченных зубов с использованием премиальных и надежных систем имплантатов.</p>
+                    <a href="#appointment" class="service-link">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
+                </div>
+                
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                    </div>
+                    <h3 class="service-name">Отбеливание</h3>
+                    <p class="service-desc">Абсолютно безопасное профессиональное отбеливание для достижения идеального и стойкого результата.</p>
+                    <a href="#appointment" class="service-link">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
+                </div>
+                
+                <div class="service-card animate-on-scroll" style="transition-delay: 0.3s;">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                    </div>
+                    <h3 class="service-name">Эстетическая стоматология</h3>
+                    <p class="service-desc">Установка виниров, люминиров и художественная реставрация для создания безупречной формы зубов.</p>
+                    <a href="#appointment" class="service-link">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases / Results -->
+    <section id="cases" class="cases">
+        <div class="container">
+            <div class="cases-header animate-on-scroll">
+                <h2 class="section-title">Результаты наших <em>пациентов</em></h2>
+                <p class="cases-subtitle">Реальные кейсы эстетического и функционального восстановления зубов. Мы создаем идеальные улыбки.</p>
+            </div>
+            
+            <div class="cases-grid">
+                <div class="case-card animate-on-scroll">
+                    <div class="case-image-wrapper">
+                        <img src="result1.png" alt="Результат лечения 1" class="case-image">
+                        <div class="case-overlay">
+                            <span class="case-label">До / После</span>
+                            <h4 class="case-title">Керамические виниры</h4>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="case-image-wrapper">
+                        <img src="result2.png" alt="Результат лечения 2" class="case-image">
+                        <div class="case-overlay">
+                            <span class="case-label">До / После</span>
+                            <h4 class="case-title">Тотальная реконструкция</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about bg-light">
+        <div class="container about-container">
+            <div class="about-image-wrapper animate-on-scroll fade-in-left">
+                <img src="portrait.png" alt="Доктор А. Хусни" class="about-image">
+            </div>
+            <div class="about-content animate-on-scroll fade-in-right">
+                <h2 class="section-title">О <em>специалисте</em></h2>
+                
+                <div class="about-quote">
+                    «Я — специалист, который внедряет современные технологии в стоматологию, чтобы сделать лечение комфортным и эффективным»
+                </div>
+
+                <div class="about-details">
+                    <div class="detail-item">
+                        <h4 class="detail-title">Опыт и практика</h4>
+                        <p class="detail-text">Многолетняя успешная практика в эстетической и функциональной стоматологии. Постоянное повышение квалификации.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4 class="detail-title">Особый подход</h4>
+                        <p class="detail-text">Индивидуальный план лечения с учетом физиологических особенностей. Мы лечим не зубы, а возвращаем качество жизни.</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4 class="detail-title">Основа доверия</h4>
+                        <p class="detail-text">Абсолютная прозрачность на каждом этапе, сертифицированные премиум-материалы и передовое оборудование.</p>
+                    </div>
+                </div>
+
+                <div class="doctor-profile">
+                    <div class="doctor-info">
+                        <h3 class="doctor-name">Доктор А. Хусни</h3>
+                        <p class="doctor-position">Главный врач, основатель клиники</p>
+                    </div>
+                    <div class="signature">A. Husni</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment/Gallery -->
+    <section class="gallery">
+        <div class="container gallery-container">
+            <div class="gallery-content animate-on-scroll">
+                <h2 class="section-title">Инновации в <em>каждой детали</em></h2>
+                <p class="gallery-text">Клиника оснащена оборудованием экспертного класса. Это гарантирует безопасность, безболезненность и высочайшее качество лечения.</p>
+            </div>
+            <div class="gallery-image-wrapper animate-on-scroll">
+                <img src="equipment.png" alt="Стоматологическое оборудование" class="gallery-image">
+            </div>
+        </div>
+    </section>
+    <!-- Reviews -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="reviews-header animate-on-scroll text-center">
+                <h2 class="section-title">Истории <em>доверия</em></h2>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card animate-on-scroll">
+                    <div class="review-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="review-text">«Долго искала клинику, где смогут эстетично установить виниры. Доктор Хусни превзошел все ожидания. Результат выглядит естественно, а сам процесс был абсолютно комфортным!»</p>
+                    <div class="review-client">
+                        <div class="client-avatar">Е</div>
+                        <div class="client-info">
+                            <h4 class="client-name">Елена М.</h4>
+                            <span class="client-date">Пациент клиники</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="review-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="review-text">«Премиальный уровень чувствуется с порога. Делал имплантацию — никакой боли, идеальная стерильность и прозрачный план лечения. Теперь улыбаюсь с уверенностью.»</p>
+                    <div class="review-client">
+                        <div class="client-avatar">Д</div>
+                        <div class="client-info">
+                            <h4 class="client-name">Дмитрий В.</h4>
+                            <span class="client-date">Пациент клиники</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="review-stars">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="review-text">«Пришла на отбеливание и гигиену перед важным событием. Очень порадовал подход и профессионализм. Зубы белее на несколько тонов, чувствительности нет.»</p>
+                    <div class="review-client">
+                        <div class="client-avatar">А</div>
+                        <div class="client-info">
+                            <h4 class="client-name">Анна С.</h4>
+                            <span class="client-date">Пациент клиники</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form (CTA) -->
+    <section id="appointment" class="appointment bg-light">
+        <div class="container appointment-container">
+            <div class="appointment-content animate-on-scroll">
+                <h2 class="section-title">Запишитесь на консультацию<br><em>прямо сейчас</em></h2>
+                <p class="appointment-text">Оставьте заявку и получите консультацию</p>
+                
+                <form class="form">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-control" placeholder="Телефон" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-block">Записаться</button>
+                        <a href="https://wa.me/70000000000" target="_blank" class="btn btn-outline btn-whatsapp btn-block" style="margin-top: 1rem;">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="whatsapp-icon"><path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.112.551 4.17 1.597 5.986L.141 23.364l5.485-1.439A11.968 11.968 0 0012.031 24c6.645 0 12.031-5.385 12.031-12.031S18.676 0 12.031 0zm3.832 17.266c-.161.455-.939.873-1.32.915-.353.039-.817.067-2.387-.584-1.896-.786-3.111-2.73-3.203-2.853-.092-.123-.765-1.02-.765-1.947 0-.928.483-1.385.653-1.57.17-.184.37-.23.493-.23.123 0 .245.001.353.006.115.005.27-.044.423.324.161.388.553 1.355.603 1.454.049.099.081.215.02.338-.061.123-.092.199-.184.307-.092.108-.195.235-.276.323-.09.096-.184.202-.08.382.104.18 .462.766.992 1.24.685.612 1.258.8 1.438.892.18.092.285.077.392-.046.108-.123.465-.541.59-.727.123-.184.246-.153.415-.092.17.061 1.076.507 1.26.599.184.092.307.138.353.215.046.077.046.446-.115.901z"/></svg>
+                            Написать в WhatsApp
+                        </a>
+                    </div>
+                    <p class="form-disclaimer">Оставляя заявку, вы соглашаетесь с политикой конфиденциальности</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacts" class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">ALIDENT.</a>
+                <p class="footer-tagline">Премиальная стоматология</p>
+            </div>
+            
+            <div class="footer-contacts">
+                <div class="contact-item">
+                    <span class="contact-label">Телефон</span>
+                    <a href="tel:+74950000000" class="contact-value">+7 (495) 000-00-00</a>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-label">Адрес</span>
+                    <span class="contact-value">г. Москва, Пресненская наб., 12</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-label">Время работы</span>
+                    <span class="contact-value">Ежедневно 09:00 - 21:00</span>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 ALIDENT. Все права защищены.</p>
+            <div class="footer-links">
+                <a href="#">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/70000000000" target="_blank" class="floating-whatsapp" aria-label="Написать в WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.112.551 4.17 1.597 5.986L.141 23.364l5.485-1.439A11.968 11.968 0 0012.031 24c6.645 0 12.031-5.385 12.031-12.031S18.676 0 12.031 0zm3.832 17.266c-.161.455-.939.873-1.32.915-.353.039-.817.067-2.387-.584-1.896-.786-3.111-2.73-3.203-2.853-.092-.123-.765-1.02-.765-1.947 0-.928.483-1.385.653-1.57.17-.184.37-.23.493-.23.123 0 .245.001.353.006.115.005.27-.044.423.324.161.388.553 1.355.603 1.454.049.099.081.215.02.338-.061.123-.092.199-.184.307-.092.108-.195.235-.276.323-.09.096-.184.202-.08.382.104.18 .462.766.992 1.24.685.612 1.258.8 1.438.892.18.092.285.077.392-.046.108-.123.465-.541.59-.727.123-.184.246-.153.415-.092.17.061 1.076.507 1.26.599.184.092.307.138.353.215.046.077.046.446-.115.901z"/></svg>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
